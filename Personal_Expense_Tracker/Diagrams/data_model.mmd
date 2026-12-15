@@ -1,0 +1,6 @@
+erDiagram
+ CATEGORIES ||--o{ EXPENSES : classifies
+ CATEGORIES ||--o{ BUDGETS : allocates
+ CATEGORIES { NUMBER category_id PK VARCHAR category_name }
+ EXPENSES { NUMBER transaction_id PK DATE transaction_date VARCHAR description NUMBER category_id FK VARCHAR transaction_type NUMBER amount VARCHAR payment_method }
+ BUDGETS { NUMBER budget_id PK DATE budget_month NUMBER category_id FK NUMBER budget_amount }

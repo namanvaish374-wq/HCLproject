@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M1,1 L11,6 L1,11 Z" fill="#397a86"/>
+    </marker>
+    <style>
+      .title{font:700 25px Arial,sans-serif;fill:#173d66}
+      .head{font:700 19px Arial,sans-serif;fill:#173d66}
+      .body{font:15px Arial,sans-serif;fill:#263746}
+      .small{font:13px Arial,sans-serif;fill:#506575}
+      .box{fill:#f1f6f8;stroke:#73a3a9;stroke-width:2;rx:14}
+      .arrow{stroke:#397a86;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1200" height="360" fill="#ffffff"/>
+  <text x="38" y="42" class="title">Power BI data source and handoff</text>
+  <rect x="35" y="78" width="270" height="205" class="box"/>
+  <text x="58" y="115" class="head">1. Source files</text>
+  <text x="58" y="155" class="body">Dataset/expenses.csv</text>
+  <text x="58" y="185" class="body">Dataset/budgets.csv</text>
+  <text x="58" y="235" class="small">Synthetic input transactions</text>
+  <path d="M308 180 H365" class="arrow"/>
+  <rect x="375" y="78" width="270" height="205" class="box"/>
+  <text x="398" y="115" class="head">2. Prepare data</text>
+  <text x="398" y="155" class="body">Python + pandas</text>
+  <text x="398" y="185" class="body">Clean and aggregate</text>
+  <text x="398" y="235" class="small">Build monthly budget comparison</text>
+  <path d="M648 180 H705" class="arrow"/>
+  <rect x="715" y="78" width="270" height="205" class="box"/>
+  <text x="738" y="115" class="head">3. Output CSVs</text>
+  <text x="738" y="150" class="body">Outputs/</text>
+  <text x="738" y="176" class="body">cleaned_transactions.csv</text>
+  <text x="738" y="202" class="body">budget_vs_actual.csv</text>
+  <text x="738" y="235" class="small">These are the Power BI data sources</text>
+  <path d="M988 180 H1040" class="arrow"/>
+  <rect x="1050" y="106" width="125" height="150" class="box"/>
+  <text x="1065" y="145" class="head">4. Power BI</text>
+  <text x="1065" y="177" class="body">Get Data</text>
+  <text x="1065" y="202" class="body">Text/CSV</text>
+  <text x="1065" y="234" class="small">Dashboard</text>
+</svg>

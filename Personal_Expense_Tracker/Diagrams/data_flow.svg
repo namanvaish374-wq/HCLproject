@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
+ <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L11 6L1 11Z" fill="#397a86"/></marker><style>
+ text{font-family:Arial,sans-serif;fill:#263746}.title{font-size:26px;font-weight:bold;fill:#173d66}.h{font-size:18px;font-weight:bold;fill:#173d66}.b{font-size:14px}.s{font-size:12px;fill:#526879}.box{fill:#f2f7f9;stroke:#73a3a9;stroke-width:2;rx:14}.arrow{stroke:#397a86;stroke-width:3;fill:none;marker-end:url(#a)}
+ </style></defs><rect width="1200" height="390" fill="white"/>
+ <text x="35" y="45" class="title">Power BI Data Flow - exact CSV handoff</text>
+ <rect x="25" y="90" width="250" height="220" class="box"/><text x="48" y="128" class="h">1. Source files</text><text x="48" y="165" class="b">Dataset/expenses.csv</text><text x="48" y="193" class="b">Dataset/budgets.csv</text><text x="48" y="250" class="s">Synthetic input rows</text>
+ <path d="M278 195H330" class="arrow"/>
+ <rect x="340" y="90" width="235" height="220" class="box"/><text x="363" y="128" class="h">2. Transform</text><text x="363" y="165" class="b">Python + pandas</text><text x="363" y="193" class="b">Clean, derive Month</text><text x="363" y="221" class="b">Aggregate + compare</text>
+ <path d="M578 195H628" class="arrow"/>
+ <rect x="638" y="90" width="310" height="220" class="box"/><text x="661" y="128" class="h">3. Power BI input files</text><text x="661" y="165" class="b">Outputs/cleaned_transactions.csv</text><text x="661" y="197" class="b">Outputs/budget_vs_actual.csv</text><text x="661" y="250" class="s">One transaction table + one budget table</text>
+ <path d="M951 195H1000" class="arrow"/>
+ <rect x="1010" y="120" width="165" height="160" class="box"/><text x="1028" y="158" class="h">4. Power BI</text><text x="1028" y="190" class="b">Home &gt; Get Data</text><text x="1028" y="218" class="b">Text/CSV</text><text x="1028" y="248" class="s">Model + visuals</text>
+ <text x="40" y="350" class="s">Power BI imports the two files in Outputs; it does not read directly from Oracle in this implementation.</text>
+</svg>

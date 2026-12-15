@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+ <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L11 6L1 11Z" fill="#397a86"/></marker><style>
+ text{font-family:Arial,sans-serif;fill:#263746}.title{font-size:27px;font-weight:bold;fill:#173d66}.h{font-size:19px;font-weight:bold;fill:#173d66}.b{font-size:15px}.s{font-size:13px;fill:#526879}.box{fill:#f2f7f9;stroke:#73a3a9;stroke-width:2;rx:14}.arrow{stroke:#397a86;stroke-width:3;fill:none;marker-end:url(#a)}
+ </style></defs>
+ <rect width="1200" height="520" fill="white"/><text x="38" y="45" class="title">System Architecture - Personal Expense Tracker</text>
+ <rect x="35" y="95" width="220" height="135" class="box"/><text x="58" y="132" class="h">Synthetic inputs</text><text x="58" y="165" class="b">expenses.csv</text><text x="58" y="192" class="b">budgets.csv</text>
+ <path d="M258 162H312" class="arrow"/>
+ <rect x="322" y="95" width="220" height="135" class="box"/><text x="345" y="132" class="h">Python analysis</text><text x="345" y="165" class="b">pandas cleaning</text><text x="345" y="192" class="b">grouping + KPIs</text>
+ <path d="M545 162H598" class="arrow"/>
+ <rect x="608" y="95" width="250" height="135" class="box"/><text x="631" y="132" class="h">Prepared outputs</text><text x="631" y="165" class="b">clean transactions</text><text x="631" y="192" class="b">monthly / budget CSVs</text>
+ <path d="M861 162H914" class="arrow"/>
+ <rect x="924" y="95" width="235" height="135" class="box"/><text x="947" y="132" class="h">Power BI</text><text x="947" y="165" class="b">Get Data: Text/CSV</text><text x="947" y="192" class="b">interactive report design</text>
+ <path d="M430 234V300H295" class="arrow"/>
+ <rect x="35" y="315" width="520" height="130" class="box"/><text x="58" y="353" class="h">Oracle SQL and PL/SQL track</text><text x="58" y="385" class="b">DDL, category/expense/budget tables, grouped queries, monthly budget procedure</text><text x="58" y="415" class="s">Prepared independently; database execution was unavailable.</text>
+ <path d="M858 382H915" class="arrow"/>
+ <rect x="925" y="315" width="234" height="130" class="box"/><text x="948" y="353" class="h">Evidence</text><text x="948" y="385" class="b">CSV checks + charts</text><text x="948" y="415" class="b">terminal capture</text>
+</svg>

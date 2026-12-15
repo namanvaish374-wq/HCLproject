@@ -1,0 +1,7 @@
+flowchart LR
+ CSV[Synthetic expenses.csv plus budgets.csv] --> PY[Python pandas cleaning and aggregation]
+ PY --> OUT[Outputs cleaned_transactions.csv and budget_vs_actual.csv]
+ PY --> CHART[PNG charts]
+ CSV --> ORA[Oracle SQL tables and analysis]
+ ORA --> PROC[PL SQL budget check]
+ OUT --> BI[Power BI Home Get Data Text CSV]

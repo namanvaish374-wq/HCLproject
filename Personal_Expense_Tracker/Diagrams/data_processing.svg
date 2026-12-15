@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+ <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L11 6L1 11Z" fill="#397a86"/></marker><style>
+ text{font-family:Arial,sans-serif;fill:#263746}.title{font-size:25px;font-weight:bold;fill:#173d66}.h{font-size:17px;font-weight:bold;fill:#173d66}.b{font-size:13px}.box{fill:#f2f7f9;stroke:#73a3a9;stroke-width:2;rx:12}.arrow{stroke:#397a86;stroke-width:3;fill:none;marker-end:url(#a)}
+ </style></defs><rect width="1200" height="360" fill="white"/><text x="35" y="42" class="title">Data Processing Workflow</text>
+ <rect x="25" y="100" width="205" height="145" class="box"/><text x="45" y="140" class="h">Read</text><text x="45" y="171" class="b">CSV rows and</text><text x="45" y="194" class="b">column schema</text>
+ <path d="M233 173H270" class="arrow"/><rect x="280" y="100" width="205" height="145" class="box"/><text x="300" y="140" class="h">Validate</text><text x="300" y="171" class="b">IDs, dates, types,</text><text x="300" y="194" class="b">numeric amounts</text>
+ <path d="M488 173H525" class="arrow"/><rect x="535" y="100" width="205" height="145" class="box"/><text x="555" y="140" class="h">Normalize</text><text x="555" y="171" class="b">Drop invalid rows,</text><text x="555" y="194" class="b">remove duplicate IDs</text>
+ <path d="M743 173H780" class="arrow"/><rect x="790" y="100" width="180" height="145" class="box"/><text x="810" y="140" class="h">Aggregate</text><text x="810" y="171" class="b">Month, category,</text><text x="810" y="194" class="b">budget variance</text>
+ <path d="M973 173H1010" class="arrow"/><rect x="1020" y="100" width="160" height="145" class="box"/><text x="1040" y="140" class="h">Export</text><text x="1040" y="171" class="b">CSVs + charts</text><text x="1040" y="194" class="b">for review</text>
+ <text x="35" y="295" class="b">Refund handling: negative expense amounts remain in the expense group and reduce net spend.</text>
+</svg>

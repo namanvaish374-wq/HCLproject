@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500">
+ <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L11 6L1 11Z" fill="#397a86"/></marker><style>
+ text{font-family:Arial,sans-serif;fill:#263746}.title{font-size:25px;font-weight:bold;fill:#173d66}.h{font-size:17px;font-weight:bold;fill:#173d66}.b{font-size:13px}.box{fill:#f2f7f9;stroke:#73a3a9;stroke-width:2;rx:12}.arrow{stroke:#397a86;stroke-width:3;fill:none;marker-end:url(#a)}
+ </style></defs><rect width="1100" height="500" fill="white"/><text x="35" y="42" class="title">Project Workflow</text>
+ <rect x="40" y="90" width="210" height="110" class="box"/><text x="60" y="128" class="h">1. Create sample</text><text x="60" y="158" class="b">12 months, 180 rows</text><text x="60" y="180" class="b">+ monthly budgets</text>
+ <path d="M253 145H295" class="arrow"/><rect x="305" y="90" width="210" height="110" class="box"/><text x="325" y="128" class="h">2. Validate</text><text x="325" y="158" class="b">IDs, dates, amounts</text><text x="325" y="180" class="b">refund rules</text>
+ <path d="M518 145H560" class="arrow"/><rect x="570" y="90" width="210" height="110" class="box"/><text x="590" y="128" class="h">3. Analyze</text><text x="590" y="158" class="b">KPIs, monthly and</text><text x="590" y="180" class="b">category summaries</text>
+ <path d="M783 145H825" class="arrow"/><rect x="835" y="90" width="220" height="110" class="box"/><text x="855" y="128" class="h">4. Compare budget</text><text x="855" y="158" class="b">actual, variance,</text><text x="855" y="180" class="b">status per month</text>
+ <path d="M945 204V278H780" class="arrow"/><rect x="570" y="295" width="210" height="110" class="box"/><text x="590" y="333" class="h">5. Export evidence</text><text x="590" y="363" class="b">CSV summaries,</text><text x="590" y="385" class="b">charts, test log</text>
+ <path d="M568 350H518" class="arrow"/><rect x="305" y="295" width="210" height="110" class="box"/><text x="325" y="333" class="h">6. Build report</text><text x="325" y="363" class="b">reference-style pages</text><text x="325" y="385" class="b">with actual evidence</text>
+ <path d="M303 350H253" class="arrow"/><rect x="40" y="295" width="210" height="110" class="box"/><text x="60" y="333" class="h">7. Dashboard handoff</text><text x="60" y="363" class="b">Power BI imports</text><text x="60" y="385" class="b">two prepared CSVs</text>
+</svg>

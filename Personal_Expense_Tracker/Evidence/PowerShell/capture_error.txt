@@ -1,0 +1,1 @@
+Captured foreground window 20,20,1020,750
